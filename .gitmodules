@@ -26,6 +26,9 @@
 [submodule "golemworldbank"]
 	path = golemworldbank
 	url = https://github.com/sedzinfo/golemworldbank
+[submodule "rghcard"]
+	path = rghcard
+	url = https://github.com/sedzinfo/rghcard
 [submodule "rwf"]
 	path = rwf
 	url = https://github.com/sedzinfo/rwf
